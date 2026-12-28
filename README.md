@@ -167,18 +167,17 @@ A reusable prediction function was developed to predict house prices for new pro
 
 ## 📈 Visualizations
 
-The project includes the following visualizations:
+### 1. Final Model Performance
+![Final Model Performance](Visualizations/final_model_performance.png)
 
-- House Price Distribution
-- Area Distribution
-- Numerical Feature Histograms
-- Numerical Feature Boxplots
-- Correlation Heatmap
-- Area vs Price Scatter Plot
-- Actual vs Predicted Prices
-- Prediction Error Distribution
-- Model Performance Comparison
-- Random Forest Feature Importance
+### 2. Feature Importance
+![Feature Importance](Visualizations/feature_importance.png)
+
+### 3. Actual vs Predicted House Prices
+![Actual vs Predicted](Visualizations/actual_vs_predicted.png)
+
+### 4. Prediction Error Distribution
+![Prediction Error Distribution](Visualizations/prediction_error_distribution.png)
 
 ## 📁 Reports & Outputs
 
