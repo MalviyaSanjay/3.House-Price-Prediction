@@ -263,8 +263,8 @@ Run the notebook cells to explore the data, train models, evaluate performance, 
 
 **Sanjay Malviya**
 
-- GitHub: [Sanjay Malviya]\([https://github.com/MalviyaSanjay](https://github.com/MalviyaSanjay))
-- LinkedIn: [Sanjay Malviya]\([https://www.linkedin.com/in/malviyasanjay](https://www.linkedin.com/in/malviyasanjay))
+- GitHub: [Sanjay Malviya](https://github.com/MalviyaSanjay)
+- LinkedIn: [Sanjay Malviya](https://www.linkedin.com/in/malviyasanjay)
 
 ## 📄 License
 
